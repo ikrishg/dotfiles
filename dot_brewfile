@@ -14,8 +14,10 @@ brew "gh"
 # Productivity
 
 cask "notion-calendar"
-cask "microsoft-office"
-cask "obsidian"
+cask "microsoft-outlook"
+cask "microsoft-powerpoint"
+cask "microsoft-word"
+cask "microsoft-excel"
 
 cask "discord"
 cask "slack"
@@ -28,6 +30,9 @@ brew "golang"
 brew "uv"
 
 brew "rustup"
+
+brew "r"
+cask "rstudio"
 
 # containers
 
@@ -44,6 +49,9 @@ cask "imageoptim"
 
 # Basic Apps everybody has.
 
+cask "aside"
+cask "helium-browser"
+
 cask "raycast"
 cask "zoom"
 cask "spotify"
@@ -53,22 +61,22 @@ cask "spotify"
 cask "zed"
 brew "neovim"
 
-# Vibecoding Tools
+# Agents
 
-cask "chatgpt"
-
-cask "cursor"
+cask "grok-build-app"
+cask "grok-build"
 cask "grok-bot"
 
 cask "claude"
 cask "claude-code"
+cask "claude-duet"
 
-cask "coderabbit"
+brew "opencode"
 
 # Design & Video Editing
 
 cask "affinity"
+cask "cavalry"
 cask "figma"
 
-cask "paper-design"
 cask "cap"

@@ -1,13 +1,13 @@
 apple:
-  computername: "Krish's M1"
+  computername: "Krish's M2"
   hostname: "krishg"
-  localhostname: "krishg"
+  localhostname: "ikrishg"
 
 git:
   config:
     user:
       name: "Krish Gupta"
-      email: "135469703+kkrishguptaa@users.noreply.github.com"
+      email: "135469703+ikrishg@users.noreply.github.com"
 
 github:
   username: ikrishg
