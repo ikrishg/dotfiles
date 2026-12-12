@@ -41,7 +41,12 @@ def read_spaces():
                          capture_output=True)
     if out.returncode == 0 and out.stdout:
         try:
-            return plistlib.loads(out.stdout)
+            data = plistlib.loads(out.stdout)
+            # cfprefsd can intermittently return an empty dict for this
+            # domain while the plist file on disk is intact; only trust
+            # the export when it actually contains the spaces config.
+            if isinstance(data, dict) and 'SpacesDisplayConfiguration' in data:
+                return data
         except Exception:
             pass
     return plistlib.load(open(os.path.expanduser(
@@ -60,6 +65,10 @@ def ordered_uuids(data):
 def main():
     data = read_spaces()
     uuids = ordered_uuids(data)
+    if not uuids:
+        print("mac-spaces: no desktops found in com.apple.spaces; "
+              "refusing to write empty bindings.", file=sys.stderr)
+        sys.exit(1)
     desired = {}
     for i in range(min(WANT, len(uuids))):
         for bid in DESKTOPS[i]:
