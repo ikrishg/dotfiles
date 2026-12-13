@@ -52,7 +52,7 @@ cask "imageoptim"
 cask "aside"
 cask "helium-browser"
 
-cask "raycast"
+cask "tinycast"
 cask "zoom"
 cask "spotify"
 
