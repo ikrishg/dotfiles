@@ -53,6 +53,7 @@ cask "aside"
 cask "helium-browser"
 
 cask "tinycast"
+cask "domzilla-caffeine"
 cask "zoom"
 cask "spotify"
 
