@@ -8,4 +8,4 @@ ohmyzsh/ohmyzsh path:plugins/git
 agkozak/zsh-z
 MichaelAquilina/zsh-you-should-use
 
-zdharma/fast-syntax-highlighting
+zdharma-continuum/fast-syntax-highlighting
