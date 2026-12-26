@@ -1,0 +1,12 @@
+# Mole Whitelist - Protected paths won't be deleted
+# mole_whitelist_format=2
+# Saved selections replace optional defaults; built-in safety protections still apply.
+# Add one pattern per line to keep items safe.
+
+{{ .chezmoi.homeDir }}/.ollama/models/*
+{{ .chezmoi.homeDir }}/Library/Caches/JetBrains*
+{{ .chezmoi.homeDir }}/Library/Caches/com.jetbrains.toolbox*
+{{ .chezmoi.homeDir }}/Library/Application Support/JetBrains*
+{{ .chezmoi.homeDir }}/Library/Caches/com.apple.finder
+{{ .chezmoi.homeDir }}/Library/Mobile Documents*
+{{ .chezmoi.homeDir }}/Library/Caches/antidote*
