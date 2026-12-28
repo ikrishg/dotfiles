@@ -1,0 +1,22 @@
+{
+  "$schema": "https://opencode.ai/v2/cli.json",
+  "animations": true,
+  "session": {
+    "thinking": "show"
+  },
+  "tabs": {
+    "mode": "off",
+    "scope": "cwd",
+    "layout": "horizontal"
+  },
+  "diffs": {
+    "view": "split"
+  },
+  "prompt": {
+    "image_preview": true
+  },
+  "theme": {
+    "name": "cosmopolitan",
+    "mode": "system"
+  }
+}

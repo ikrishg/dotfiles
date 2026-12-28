@@ -1,6 +1,9 @@
 .ssh/id_*
 !*.pub
 
+# opencode: contains the local service password, never sync
+.config/opencode/service.json
+
 # github stuff
 
 README.md
