@@ -3,10 +3,17 @@
 # Saved selections replace optional defaults; built-in safety protections still apply.
 # Add one pattern per line to keep items safe.
 
-{{ .chezmoi.homeDir }}/.ollama/models/*
-{{ .chezmoi.homeDir }}/Library/Caches/JetBrains*
-{{ .chezmoi.homeDir }}/Library/Caches/com.jetbrains.toolbox*
-{{ .chezmoi.homeDir }}/Library/Application Support/JetBrains*
-{{ .chezmoi.homeDir }}/Library/Caches/com.apple.finder
-{{ .chezmoi.homeDir }}/Library/Mobile Documents*
-{{ .chezmoi.homeDir }}/Library/Caches/antidote*
+/Users/krishg/.ollama/models/*
+/Users/krishg/Library/Caches/JetBrains*
+/Users/krishg/Library/Caches/com.jetbrains.toolbox*
+/Users/krishg/Library/Application Support/JetBrains*
+/Users/krishg/Library/Caches/com.apple.finder
+/Users/krishg/Library/Mobile Documents*
+/Users/krishg/Library/Caches/antidote*
+
+# Live AI agent sessions (Claude Code / cursor-agent run for hours;
+# never let clean touch their state, versions, or npx MCP servers)
+/Users/krishg/.claude/*
+/Users/krishg/.cursor/*
+/Users/krishg/.local/share/cursor-agent/*
+/Users/krishg/.npm/_npx/*
