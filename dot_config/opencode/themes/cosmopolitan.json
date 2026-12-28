@@ -1,0 +1,206 @@
+{
+  "$schema": "https://opencode.ai/theme.json",
+  "defs": {},
+  "theme": {
+    "primary": {
+      "dark": "#59C2FF",
+      "light": "#31748f"
+    },
+    "secondary": {
+      "dark": "#D2A6FF",
+      "light": "#907aa9"
+    },
+    "accent": {
+      "dark": "#E6B450",
+      "light": "#d7827e"
+    },
+    "error": {
+      "dark": "#D95757",
+      "light": "#b4637a"
+    },
+    "warning": {
+      "dark": "#E6B673",
+      "light": "#ea9d34"
+    },
+    "success": {
+      "dark": "#7FD962",
+      "light": "#286983"
+    },
+    "info": {
+      "dark": "#39BAE6",
+      "light": "#56949f"
+    },
+    "text": {
+      "dark": "#BFBDB6",
+      "light": "#575279"
+    },
+    "textMuted": {
+      "dark": "#565B66",
+      "light": "#9893a5"
+    },
+    "background": {
+      "dark": "#0B0E14",
+      "light": "#faf4ed"
+    },
+    "backgroundPanel": {
+      "dark": "#0F131A",
+      "light": "#fffaf3"
+    },
+    "backgroundElement": {
+      "dark": "#0D1017",
+      "light": "#f2e9e1"
+    },
+    "border": {
+      "dark": "#6C7380",
+      "light": "#dfdad9"
+    },
+    "borderActive": {
+      "dark": "#6C7380",
+      "light": "#31748f"
+    },
+    "borderSubtle": {
+      "dark": "#11151C",
+      "light": "#f4ede8"
+    },
+    "diffAdded": {
+      "dark": "#7FD962",
+      "light": "#286983"
+    },
+    "diffRemoved": {
+      "dark": "#F26D78",
+      "light": "#b4637a"
+    },
+    "diffContext": {
+      "dark": "#ACB6BF",
+      "light": "#9893a5"
+    },
+    "diffHunkHeader": {
+      "dark": "#ACB6BF",
+      "light": "#907aa9"
+    },
+    "diffHighlightAdded": {
+      "dark": "#AAD94C",
+      "light": "#286983"
+    },
+    "diffHighlightRemoved": {
+      "dark": "#F07178",
+      "light": "#b4637a"
+    },
+    "diffAddedBg": {
+      "dark": "#20303b",
+      "light": "#e5f2f3"
+    },
+    "diffRemovedBg": {
+      "dark": "#37222c",
+      "light": "#fce5e8"
+    },
+    "diffContextBg": {
+      "dark": "#0F131A",
+      "light": "#fffaf3"
+    },
+    "diffLineNumber": {
+      "dark": "#ACB6BF",
+      "light": "#6c6875"
+    },
+    "diffAddedLineNumberBg": {
+      "dark": "#1b2b34",
+      "light": "#e5f2f3"
+    },
+    "diffRemovedLineNumberBg": {
+      "dark": "#2d1f26",
+      "light": "#fce5e8"
+    },
+    "markdownText": {
+      "dark": "#BFBDB6",
+      "light": "#575279"
+    },
+    "markdownHeading": {
+      "dark": "#D2A6FF",
+      "light": "#907aa9"
+    },
+    "markdownLink": {
+      "dark": "#59C2FF",
+      "light": "#31748f"
+    },
+    "markdownLinkText": {
+      "dark": "#39BAE6",
+      "light": "#d7827e"
+    },
+    "markdownCode": {
+      "dark": "#AAD94C",
+      "light": "#286983"
+    },
+    "markdownBlockQuote": {
+      "dark": "#E6B673",
+      "light": "#9893a5"
+    },
+    "markdownEmph": {
+      "dark": "#E6B673",
+      "light": "#ea9d34"
+    },
+    "markdownStrong": {
+      "dark": "#FFB454",
+      "light": "#b4637a"
+    },
+    "markdownHorizontalRule": {
+      "dark": "#565B66",
+      "light": "#dfdad9"
+    },
+    "markdownListItem": {
+      "dark": "#59C2FF",
+      "light": "#31748f"
+    },
+    "markdownListEnumeration": {
+      "dark": "#39BAE6",
+      "light": "#d7827e"
+    },
+    "markdownImage": {
+      "dark": "#59C2FF",
+      "light": "#31748f"
+    },
+    "markdownImageText": {
+      "dark": "#39BAE6",
+      "light": "#d7827e"
+    },
+    "markdownCodeBlock": {
+      "dark": "#BFBDB6",
+      "light": "#575279"
+    },
+    "syntaxComment": {
+      "dark": "#ACB6BF",
+      "light": "#9893a5"
+    },
+    "syntaxKeyword": {
+      "dark": "#FF8F40",
+      "light": "#286983"
+    },
+    "syntaxFunction": {
+      "dark": "#FFB454",
+      "light": "#d7827e"
+    },
+    "syntaxVariable": {
+      "dark": "#59C2FF",
+      "light": "#575279"
+    },
+    "syntaxString": {
+      "dark": "#AAD94C",
+      "light": "#ea9d34"
+    },
+    "syntaxNumber": {
+      "dark": "#D2A6FF",
+      "light": "#907aa9"
+    },
+    "syntaxType": {
+      "dark": "#E6B673",
+      "light": "#56949f"
+    },
+    "syntaxOperator": {
+      "dark": "#F29668",
+      "light": "#797593"
+    },
+    "syntaxPunctuation": {
+      "dark": "#BFBDB6",
+      "light": "#797593"
+    }
+  }
+}
