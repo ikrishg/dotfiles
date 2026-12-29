@@ -14,15 +14,23 @@ DRYRUN = os.environ.get('CHEZMOI_SPACES_DRYRUN') == '1'
 FAKE_PLIST = os.environ.get('MAC_SPACES_PLIST')
 
 DESKTOPS = [
-    # Desktop 1: comms + media/life
+    # Desktop 1: comms + media
+    # Brewfile: notion-calendar, outlook, discord, slack, whatsapp, zoom, spotify
+    # Also system apps: FaceTime, Mail, Messages, Music, Photos, iPhone Mirroring
     ["com.apple.facetime", "com.apple.mail", "com.apple.mobilesms",
      "com.apple.music", "com.apple.photos", "com.apple.screencontinuity",
      "com.cron.electron", "com.hnc.discord", "com.microsoft.outlook",
      "com.spotify.client", "com.tinyspeck.slackmacgap",
      "net.whatsapp.whatsapp", "us.zoom.xos"],
     # Desktop 2: browser
-    ["com.apple.safari", "at.studio.asidebrowser", "net.imput.helium"],
+    # Brewfile: aside. Also Safari.
+    ["com.apple.safari", "at.studio.asidebrowser"],
     # Desktop 3: work / dev / AI / editing
+    # Brewfile: ghostty, zed, rstudio, grok-build-app, grok-bot, claude,
+    # claude-duet, figma, affinity, cavalry, cap, shottr, imageoptim,
+    # word, excel, powerpoint. Also Claude Code URL Handler, Xcode,
+    # Terminal, Edits.
+    # Unbound on purpose: Tinycast, Caffeine (menu bar, all desktops).
     ["com.anthropic.claudefordesktop", "com.anthropic.aibo.macos",
      "com.anthropic.claude-code-url-handler", "com.todesktop.230313mzl4w4u92",
      "com.anysphere.sand", "dev.zed.zed", "com.apple.dt.xcode",

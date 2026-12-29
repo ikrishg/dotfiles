@@ -9,5 +9,10 @@ RUSTUP_BIN="${RUSTUP_BIN:-$(brew --prefix rustup)/bin}"
 export PATH="$RUSTUP_BIN:$PATH"
 export PATH="$HOME/.cargo/bin:$PATH"
 
+# fnm manages Node. Default is the latest LTS, refreshed by chezmoi apply.
+if command -v fnm >/dev/null; then
+  eval "$(fnm env --use-on-cd --version-file-strategy=recursive)"
+fi
+
 # Deduplicate PATH
 typeset -U PATH
