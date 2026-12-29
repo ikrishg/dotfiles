@@ -107,3 +107,15 @@
 	worktree-add = worktree add
 	worktree-remove = worktree remove
 	recent-branches = !git reflog --format='%gs' | grep 'checkout: moving' | sed 's/.*from //' | awk '!seen[$0]++' | head -10
+
+[gpg "ssh"]
+	program = /usr/bin/ssh-keygen
+	allowedSignersFile = {{ .chezmoi.homeDir }}/.config/git/allowed_signers
+
+[credential "https://github.com"]
+	helper = 
+	helper = !/opt/homebrew/bin/gh auth git-credential
+
+[credential "https://gist.github.com"]
+	helper = 
+	helper = !/opt/homebrew/bin/gh auth git-credential
