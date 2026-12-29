@@ -1,4 +1,54 @@
 #!/bin/bash
 
 brew bundle install --global
+
+# Keep default Node on the latest LTS. chezmoi update/apply re-runs this,
+# so a new LTS patch is installed and selected automatically.
+if command -v fnm >/dev/null 2>&1; then
+    eval "$(fnm env)"
+
+    echo "fnm: installing latest Node LTS"
+    fnm install --lts
+
+    latest_lts="$(fnm list-remote --lts | awk 'NF { version=$1 } END { print version }')"
+    if [[ -z "$latest_lts" ]]; then
+        echo "fnm: could not resolve latest LTS" >&2
+        exit 1
+    fi
+
+    fnm default "$latest_lts"
+    echo "fnm: default Node is $(fnm exec --using=default -- node -v)"
+
+    # Globals live inside a specific Node install, so reinstall them after
+    # the default version changes.
+    fnm exec --using=default -- npm install -g --allow-scripts=bun,pnpm bun pnpm command-code
+
+    default_bin="${FNM_DIR:-$HOME/.local/share/fnm}/aliases/default/bin"
+    mkdir -p "$HOME/.local/bin"
+    brew_bin=""
+    if command -v brew >/dev/null 2>&1; then
+        brew_bin="$(brew --prefix)/bin"
+    fi
+
+    # Do not put node/npm/npx in ~/.local/bin: that directory is ahead of
+    # fnm on PATH and would block per-project version switching.
+    rm -f "$HOME/.local/bin/node" "$HOME/.local/bin/npm" "$HOME/.local/bin/npx"
+
+    for bin in bun bunx pnpm command-code; do
+        if [[ -e "$default_bin/$bin" ]]; then
+            ln -sfn "$default_bin/$bin" "$HOME/.local/bin/$bin"
+            if [[ -n "$brew_bin" ]]; then
+                ln -sfn "$default_bin/$bin" "$brew_bin/$bin"
+            fi
+        fi
+    done
+
+    # GUI apps often see Homebrew's bin directory, not fnm.
+    if [[ -n "$brew_bin" ]]; then
+        for bin in node npm npx; do
+            ln -sfn "$default_bin/$bin" "$brew_bin/$bin"
+        done
+    fi
+fi
+
 brew bundle cleanup --global --verbose

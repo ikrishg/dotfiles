@@ -1,83 +1,64 @@
 # Core to the dotfiles.
 brew "chezmoi"
 
-# Shell & Terminal
+# CLI / engines (no Space)
 brew "zsh"
 brew "antidote"
 brew "pure"
-
-cask "ghostty"
-
 brew "git"
 brew "gh"
 
-# Productivity
-
-cask "notion-calendar"
-cask "microsoft-outlook"
-cask "microsoft-powerpoint"
-cask "microsoft-word"
-cask "microsoft-excel"
-
-cask "discord"
-cask "slack"
-cask "whatsapp"
-
-# Programming engines
-
-brew "node"
+brew "fnm"
 brew "golang"
 brew "uv"
-
 brew "rustup"
-
 brew "r"
-cask "rstudio"
-
-# containers
 
 brew "docker"
 brew "colima"
 
-# Utilities
-
 brew "imagemagick"
 brew "mole" # disk cleanup tool.
+brew "neovim"
+
+cask "grok-build"
+cask "claude-code"
+brew "opencode"
+
+# Desktop 1: comms + media
+cask "notion-calendar"
+cask "microsoft-outlook"
+cask "discord"
+cask "slack"
+cask "whatsapp"
+cask "zoom"
+cask "spotify"
+
+# Desktop 2: browser
+cask "aside"
+
+# Desktop 3: work / dev / AI / editing
+cask "ghostty"
+cask "zed"
+cask "rstudio"
+
+cask "grok-build-app"
+cask "grok-bot"
+cask "claude"
+cask "claude-duet"
+
+cask "figma"
+cask "affinity"
+cask "cavalry"
+cask "cap"
 
 cask "shottr"
 cask "imageoptim"
 
-# Basic Apps everybody has.
+cask "microsoft-word"
+cask "microsoft-excel"
+cask "microsoft-powerpoint"
 
-cask "aside"
-cask "helium-browser"
-
+# All desktops: menu bar
 cask "tinycast"
 cask "domzilla-caffeine"
-cask "zoom"
-cask "spotify"
-
-# Devtools
-
-cask "zed"
-brew "neovim"
-
-# Agents
-
-cask "grok-build-app"
-cask "grok-build"
-cask "grok-bot"
-
-cask "claude"
-cask "claude-code"
-cask "claude-duet"
-
-brew "opencode"
-
-# Design & Video Editing
-
-cask "affinity"
-cask "cavalry"
-cask "figma"
-
-cask "cap"
